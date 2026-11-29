@@ -1,0 +1,17 @@
+pool.go
+  h_42387b1c6b634c 141
+  h_42387b1c6b634c 29-31
+README.md
+  h_42387b1c6b634c 12-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c2bd45109ef538690f360b7743d82dc51fc1107e",
+  "prompts": {},
+  "humans": {
+    "h_42387b1c6b634c": {
+      "author": "datnguyenzzz <thanh.nguyen@deliveryhero.com>"
+    }
+  }
+}
