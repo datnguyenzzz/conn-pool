@@ -9,8 +9,8 @@ goos: darwin
 goarch: arm64
 pkg: github.com/datnguyenzzz/conn-pool
 cpu: Apple M5
-BenchmarkCompare_Sync/ConnPool-10                9989264               117.8 ns/op             0 B/op          0 allocs/op
-BenchmarkCompare_Sync/Puddle-10                 11394027               104.7 ns/op             0 B/op          0 allocs/op
-BenchmarkCompare_Async/ConnPool-10               4709925               257.6 ns/op             0 B/op          0 allocs/op
-BenchmarkCompare_Async/Puddle-10                 2486612               477.0 ns/op             0 B/op          0 allocs/op
+BenchmarkCompare_Sync/ConnPool-10               15422751                75.09 ns/op            0 B/op          0 allocs/op
+BenchmarkCompare_Sync/Puddle-10                 11435781               104.1 ns/op             0 B/op          0 allocs/op
+BenchmarkCompare_Async/ConnPool-10               8849250               136.7 ns/op             0 B/op          0 allocs/op
+BenchmarkCompare_Async/Puddle-10                 2548965               471.2 ns/op             0 B/op          0 allocs/op
 ```

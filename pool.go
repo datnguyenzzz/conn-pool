@@ -26,10 +26,9 @@ type Config struct {
 
 type Conn struct {
 	net.Conn
-	created_at   time.Time
-	last_used_at time.Time
-	closed       bool
-	released     bool
+	created_at time.Time
+	closed     bool
+	released   bool
 }
 
 // Pool is a concurrency-safe resource pool
@@ -114,7 +113,6 @@ func (p *Pool) Acquire(ctx context.Context) (*Conn, error) {
 		}
 
 		c.released = false
-		c.last_used_at = time.Now()
 		p.mu.Unlock()
 		return c, nil
 	}
@@ -140,7 +138,7 @@ func (p *Pool) Acquire(ctx context.Context) (*Conn, error) {
 	p.mu.Unlock()
 
 	now := time.Now()
-	return &Conn{Conn: raw, created_at: now, last_used_at: now}, nil
+	return &Conn{Conn: raw, created_at: now}, nil
 }
 
 // Release returns the connection to idle or closes it, then frees the semaphore token

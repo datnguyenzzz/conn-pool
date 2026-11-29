@@ -191,9 +191,6 @@ func TestAcquire_Basics(t *testing.T) {
 	if c1.created_at.Before(before) || c1.created_at.After(after) {
 		t.Fatalf("created_at %v out of range [%v, %v]", c1.created_at, before, after)
 	}
-	if c1.last_used_at.Before(before) || c1.last_used_at.After(after) {
-		t.Fatalf("last_used_at %v out of range [%v, %v]", c1.last_used_at, before, after)
-	}
 
 	// Verify Pool state
 	p.mu.Lock()
