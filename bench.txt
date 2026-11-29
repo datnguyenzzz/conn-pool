@@ -1,0 +1,8 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/datnguyenzzz/conn-pool
+cpu: Apple M5
+BenchmarkAcquireRelease_Sync-10         302235508              118.6 ns/op             0 B/op          0 allocs/op
+BenchmarkAcquireRelease_Async-10        146089167              256.9 ns/op             0 B/op          0 allocs/op
+PASS
+ok      github.com/datnguyenzzz/conn-pool       98.527s
