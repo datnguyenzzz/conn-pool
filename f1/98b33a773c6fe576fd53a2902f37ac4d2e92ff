@@ -1,0 +1,18 @@
+pool_test.go
+  h_42387b1c6b634c 1-1198
+Makefile
+  h_42387b1c6b634c 1-26
+bench.txt
+  h_42387b1c6b634c 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f198b33a773c6fe576fd53a2902f37ac4d2e92ff",
+  "prompts": {},
+  "humans": {
+    "h_42387b1c6b634c": {
+      "author": "datnguyenzzz <thanh.nguyen@deliveryhero.com>"
+    }
+  }
+}
